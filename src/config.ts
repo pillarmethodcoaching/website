@@ -13,9 +13,9 @@ export const OFFER = {
 };
 
 export const SOCIAL = {
-  instagram: 'https://www.instagram.com/goosefitnesss',
-  tiktok: 'https://www.tiktok.com/@goosefitnesss',
-  youtube: 'https://www.youtube.com/@goose_fitness',
+  instagram: 'https://www.instagram.com/mitchgooslin',
+  tiktok: 'https://www.tiktok.com/@mitchgooslin',
+  youtube: 'https://www.youtube.com/@MitchGooslin',
 };
 
 // Amazon Associates store ID (signed up 2026-11-13). Every Amazon link
